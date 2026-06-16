@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280">
+  <rect width="420" height="280" rx="32" fill="#fff8ef"/>
+  <path d="M73 185c45 22 98 33 164 33h79c25 0 43-15 43-34 0-16-11-28-30-33l-58-14c-32-8-64-7-96 2l-93 27c-19 6-33 15-42 30l33-11Z" fill="#102a2c" stroke="#123431" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M89 203h232" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+  <path d="M132 146h126c21 0 39 17 39 39v3H111v-21c0-12 9-21 21-21Z" fill="#0f6b5f" stroke="#123431" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M155 159v25M190 158v27M225 159v25" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  <text x="210" y="252" text-anchor="middle" fill="#123431" font-family="Arial, sans-serif" font-size="23" font-weight="700">Adilette Comfort</text>
+</svg>

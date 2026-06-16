@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280">
+  <rect width="420" height="280" rx="32" fill="#fff8ef"/>
+  <path d="M68 179c45 24 101 36 171 36h91c25 0 43-15 43-34 0-17-12-29-31-34l-72-17c-24-6-44-15-59-30l-35-36-31 30 22 34H97c-24 0-42 17-50 40l21 11Z" fill="#fefefe" stroke="#123431" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M91 189h250" stroke="#c7772e" stroke-width="12" stroke-linecap="round"/>
+  <path d="M152 114l-18 47M182 113l-18 50M212 116l-18 48" stroke="#0f6b5f" stroke-width="8" stroke-linecap="round"/>
+  <text x="210" y="250" text-anchor="middle" fill="#123431" font-family="Arial, sans-serif" font-size="23" font-weight="700">Tensaur Sport Kids</text>
+</svg>

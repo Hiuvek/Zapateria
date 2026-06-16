@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280">
+  <rect width="420" height="280" rx="32" fill="#f4f7f3"/>
+  <path d="M70 178c45 25 101 37 171 37h88c25 0 43-15 43-34 0-17-12-29-31-34l-73-17c-23-5-42-14-57-29l-36-35-30 30 21 32H98c-24 0-43 17-50 40l22 10Z" fill="#ffffff" stroke="#123431" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M91 189h250" stroke="#0f6b5f" stroke-width="12" stroke-linecap="round"/>
+  <path d="M145 127c35 22 73 22 113 0" stroke="#c7772e" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="272" cy="126" r="10" fill="#0f6b5f"/>
+  <text x="210" y="250" text-anchor="middle" fill="#123431" font-family="Arial, sans-serif" font-size="24" font-weight="700">Revolution Kids</text>
+</svg>

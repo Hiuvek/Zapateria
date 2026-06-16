@@ -1,0 +1,29 @@
+# Sistema / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Entorno local
+.env
+*.local
+
+# Logs y temporales
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Dependencias si se agregan despues
+vendor/
+node_modules/
+
+# Archivos comprimidos / respaldos locales
+*.zip
+*.rar
+*.7z
+
+# Cargas de usuario: conservar estructura, no archivos subidos
+uploads/productos/*
+!uploads/productos/.gitkeep

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280">
+  <rect width="420" height="280" rx="32" fill="#eef3ef"/>
+  <path d="M69 181c47 22 100 33 164 33h87c26 0 43-15 43-34 0-17-12-30-32-34l-62-13c-31-7-61-5-91 4l-92 29c-18 6-31 15-39 29l22-14Z" fill="#c79a61" stroke="#123431" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M93 198h237" stroke="#7a4a2a" stroke-width="13" stroke-linecap="round"/>
+  <path d="M122 163l78 37M163 145l91 56M220 137l58 58M124 190l74-53" stroke="#fff8ef" stroke-width="8" stroke-linecap="round"/>
+  <text x="210" y="252" text-anchor="middle" fill="#123431" font-family="Arial, sans-serif" font-size="24" font-weight="700">Huarache Piel</text>
+</svg>
